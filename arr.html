@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <title>Java Script..</title>
+<body>
+    <div>
+        <h3>1.Create an array called fruits that contains "apple", "banana", and "mango". Then print the second item.
+</h3>
+    </div>
+   <div id="result"></div>
+   <div><h3>2. Add and Remove Elements<br><br>
+Start with this array:</h3></div>
+<div><h4>◉let numbers = [1, 2, 3, 4];<br><br>
+◉Add 5 to the end of the array.
+</h4></div>
+<div><h4>◉Remove the first element.<br><br> ◉Print the final array</h4></div>
+<div id="out"></div>
+<div><h3>3. Loop Through an Array<br></h3>
+<h4>Given:<br><br>
+◉let colors = ["red", "green", "blue"];<br><br>
+◉Use a for loop to print each color in uppercase.<br>
+</div></h4>
+<div id="output"></div>
+<div><h3>5. Filter Even Numbers</h3>
+<h4>Given:<br>
+◉let nums = [1, 2, 3, 4, 5, 6];<br><br>
+◉Create a new array that contains only the even numbers.
+</h4></div>
+<div id="res"></div>
+<div><h3>7. Combine Arrays</h3>
+<h4>Combine these two arrays into one:<br><br>
+let a = [1, 2];<br>
+let b = [3, 4];
+</h4></div>
+<div id="merge"></div>
+
+    <script>
+const fruits = ["apple", "banana", "mango"];
+document.getElementById("result").innerHTML = fruits[1];
+
+let numbers = [1, 2, 3, 4];
+numbers.push(5);
+document.getElementById("out").innerHTML = numbers.join(", ");
+
+let number = [1, 2, 3, 4];
+  
+  number.push(5);   // 5 add kiya
+  number.shift();  // first digit remove ki
+
+  document.getElementById("out").innerHTML = number;
+
+let colors = ["red", "green", "blue"];
+  let html = "";
+
+  for (let i = 0; i < colors.length; i++) {
+    html += colors[i].toUpperCase() + "<br>";
+  }
+  document.getElementById("output").innerHTML = html;
+  
+  let nums = [1, 2, 3, 4, 5, 6];
+  let evenNums = [];
+
+  for (let i = 0; i < nums.length; i++) {
+    if (nums[i] % 2 === 0) {
+evenNums.push(nums[i]);
+    }
+  }
+  document.getElementById("res").innerHTML = "Even Numbers: " + evenNums;
+  
+  let a = [1, 2];
+  let b = [3, 4];
+  let combined = a.concat(b);
+  document.getElementById("merge").innerHTML = "Combined Array: " + combined;
+
+    </script>
+    
+</body>
+    </html>
